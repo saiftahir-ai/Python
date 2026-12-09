@@ -1,150 +1,126 @@
 
 # ==========================================
-# Python For Loop
-# File: 30-python-for-loop.py
+# Python While Loop
+# File: 31-python-while-loop.py
 # Company: Xenoriq Labs
 # ==========================================
 
 
 # ------------------------------------------
-# 1. Basic For Loop
+# 1. Basic While Loop
 # ------------------------------------------
 
-print("BASIC FOR LOOP")
+print("BASIC WHILE LOOP")
 
-for i in range(5):
-    print("Hello, Xenoriq Labs!")
+number = 1
 
-print()
-
-
-# ------------------------------------------
-# 2. For Loop with Numbers
-# ------------------------------------------
-
-print("PRINT NUMBERS FROM 1 TO 10")
-
-for number in range(1, 11):
+while number <= 5:
     print(number)
+    number += 1
 
 print()
 
 
 # ------------------------------------------
-# 3. String as an Iterable
+# 2. Print Numbers from 1 to 10
 # ------------------------------------------
 
-print("STRING ITERATION")
+print("NUMBERS FROM 1 TO 10")
 
-company = "Xenoriq Labs"
+number = 1
 
-for character in company:
-    print(character)
+while number <= 10:
+    print(number)
+    number += 1
 
 print()
 
 
 # ------------------------------------------
-# 4. List as an Iterable
+# 3. Countdown
 # ------------------------------------------
 
-print("LIST ITERATION")
+print("COUNTDOWN")
 
-students = ["Saif", "Ali", "Ahmed", "Usman"]
+count = 10
 
-for student in students:
-    print(student)
+while count >= 1:
+    print(count)
+    count -= 1
+
+print("Countdown completed!")
 
 print()
 
 
 # ------------------------------------------
-# 5. Tuple as an Iterable
+# 4. While Loop with Comparison Operators
 # ------------------------------------------
 
-print("TUPLE ITERATION")
+print("COMPARISON OPERATORS")
 
-languages = ("Python", "JavaScript", "C++", "Java")
+number = 1
 
-for language in languages:
-    print(language)
+while number != 6:
+    print("Number:", number)
+    number += 1
 
 print()
 
 
 # ------------------------------------------
-# 6. Dictionary as an Iterable
+# 5. While Loop with User Input
 # ------------------------------------------
 
-print("DICTIONARY ITERATION")
+print("USER INPUT")
 
-student = {
-    "name": "Saif",
-    "age": 22,
-    "city": "Sahiwal"
-}
+number = int(input("Enter a number: "))
 
-# Access dictionary keys
-for key in student:
-    print(key)
-
-print()
-
-# Access dictionary keys and values
-for key, value in student.items():
-    print(key, ":", value)
-
-print()
-
-
-# ------------------------------------------
-# 7. Set as an Iterable
-# ------------------------------------------
-
-print("SET ITERATION")
-
-skills = {"Python", "JavaScript", "React", "Node.js"}
-
-for skill in skills:
-    print(skill)
-
-print()
-
-
-# ------------------------------------------
-# 8. Loop Variables
-# ------------------------------------------
-
-print("LOOP VARIABLES")
-
-numbers = [10, 20, 30, 40, 50]
-
-for number in numbers:
+while number <= 5:
     print("Current number:", number)
+    number += 1
+
+print("Loop completed!")
 
 print()
 
 
 # ------------------------------------------
-# 9. Calculate Sum Using For Loop
+# 6. Calculate Sum from 1 to 100
 # ------------------------------------------
 
 print("SUM OF NUMBERS")
 
-numbers = [10, 20, 30, 40, 50]
-
+number = 1
 total = 0
 
-for number in numbers:
-    total = total + number
+while number <= 100:
+    total += number
+    number += 1
 
-print("Total:", total)
+print("Total Sum:", total)
 
 print()
 
 
 # ------------------------------------------
-# 10. Display Company Services
+# 7. Multiplication Table
+# ------------------------------------------
+
+print("MULTIPLICATION TABLE")
+
+number = 5
+counter = 1
+
+while counter <= 10:
+    print(number, "x", counter, "=", number * counter)
+    counter += 1
+
+print()
+
+
+# ------------------------------------------
+# 8. Display Xenoriq Labs Services
 # ------------------------------------------
 
 print("XENORIQ LABS SERVICES")
@@ -156,34 +132,57 @@ services = [
     "Flutter App Development"
 ]
 
-for service in services:
-    print("Our Service:", service)
+index = 0
+
+while index < len(services):
+    print(services[index])
+    index += 1
 
 print()
 
 
 # ------------------------------------------
-# 11. Calculate Total Marks
+# 9. Calculate Average Marks
 # ------------------------------------------
 
 print("STUDENT MARKS")
 
 marks = [85, 90, 78, 92, 88]
 
+index = 0
 total_marks = 0
 
-for mark in marks:
-    total_marks += mark
+while index < len(marks):
+    total_marks += marks[index]
+    index += 1
+
+average = total_marks / len(marks)
 
 print("Total Marks:", total_marks)
-print("Number of Subjects:", len(marks))
-print("Average Marks:", total_marks / len(marks))
+print("Average Marks:", average)
 
 print()
 
 
 # ------------------------------------------
-# 12. Final Example
+# 10. Simple Password Attempt Example
 # ------------------------------------------
 
-print("PYTHON FOR LOOP LESSON COMPLETED!")
+print("PASSWORD CHECK")
+
+correct_password = "python123"
+password = ""
+
+while password != correct_password:
+    password = input("Enter password: ")
+
+print("Access Granted!")
+
+print()
+
+
+# ------------------------------------------
+# 11. Final Example
+# ------------------------------------------
+
+print("PYTHON WHILE LOOP LESSON COMPLETED!")
