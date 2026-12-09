@@ -125,3 +125,40 @@ while index < len(services):
 
 print()
 
+# ------------------------------------------
+# 9. Calculate Average Marks
+# ------------------------------------------
+
+print("STUDENT MARKS")
+
+marks = [85, 90, 78, 92, 88]
+
+index = 0
+total_marks = 0
+
+while index < len(marks):
+    total_marks += marks[index]
+    index += 1
+
+average = total_marks / len(marks)
+
+print("Total Marks:", total_marks)
+print("Average Marks:", average)
+
+print()
+
+# ------------------------------------------
+# 10. Simple Password Attempt Example
+# ------------------------------------------
+
+print("PASSWORD CHECK")
+
+correct_password = 'python123'
+password = ""
+
+while password != correct_password:
+    password = input("Enter password: ")
+
+print("Access Granted!")
+
+print()
