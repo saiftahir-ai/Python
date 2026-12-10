@@ -1,127 +1,127 @@
-# # ------------------------------------------
-# # 1. Basic range()
-# # ------------------------------------------
+# ------------------------------------------
+# 1. Basic range()
+# ------------------------------------------
 
-# print("BASIC RANGE")
+print("BASIC RANGE")
 
-# for number in range(5):
-#     print(number)
+for number in range(5):
+    print(number)
 
-# print()
-
-
-# # ------------------------------------------
-# # 2. Range with Start and Stop
-# # ------------------------------------------
-
-# print("START AND STOP")
-
-# for number in range(1, 11):
-#     print(number)
-
-# print()
+print()
 
 
-# # ------------------------------------------
-# # 3. Range with Different Values
-# # ------------------------------------------
+# ------------------------------------------
+# 2. Range with Start and Stop
+# ------------------------------------------
 
-# print("RANGE FROM 10 TO 20")
+print("START AND STOP")
 
-# for number in range(10, 21):
-#     print(number)
+for number in range(1, 11):
+    print(number)
 
-# print()
-
-
-# # ------------------------------------------
-# # 4. Range with Step
-# # ------------------------------------------
-
-# print("STEP OF 2")
-
-# for number in range(1, 11, 2):
-#     print(number)
-
-# print()
+print()
 
 
-# # ------------------------------------------
-# # 5. Even Numbers
-# # ------------------------------------------
+# ------------------------------------------
+# 3. Range with Different Values
+# ------------------------------------------
 
-# print("EVEN NUMBERS FROM 2 TO 20")
+print("RANGE FROM 10 TO 20")
 
-# for number in range(2, 21, 2):
-#     print(number)
+for number in range(10, 21):
+    print(number)
 
-# print()
-
-
-# # ------------------------------------------
-# # 6. Odd Numbers
-# # ------------------------------------------
-
-# print("ODD NUMBERS FROM 1 TO 19")
-
-# for number in range(1, 20, 2):
-#     print(number)
-
-# print()
+print()
 
 
-# # ------------------------------------------
-# # 7. Step of 5
-# # ------------------------------------------
+# ------------------------------------------
+# 4. Range with Step
+# ------------------------------------------
 
-# print("STEP OF 5")
+print("STEP OF 2")
 
-# for number in range(5, 51, 5):
-#     print(number)
+for number in range(1, 11, 2):
+    print(number)
 
-# print()
-
-
-# # ------------------------------------------
-# # 8. Reverse Counting
-# # ------------------------------------------
-
-# print("REVERSE COUNTING")
-
-# for number in range(10, 0, -1):
-#     print(number)
-
-# print()
+print()
 
 
-# # ------------------------------------------
-# # 9. Multiplication Table
-# # ------------------------------------------
+# ------------------------------------------
+# 5. Even Numbers
+# ------------------------------------------
 
-# print("MULTIPLICATION TABLE")
+print("EVEN NUMBERS FROM 2 TO 20")
 
-# number = 5
+for number in range(2, 21, 2):
+    print(number)
 
-# for multiplier in range(1, 11):
-#     print(number, "x", multiplier, "=", number * multiplier)
-
-# print()
+print()
 
 
-# # ------------------------------------------
-# # 10. Sum of Numbers
-# # ------------------------------------------
+# ------------------------------------------
+# 6. Odd Numbers
+# ------------------------------------------
 
-# print("SUM OF NUMBERS FROM 1 TO 100")
+print("ODD NUMBERS FROM 1 TO 19")
 
-# total = 0
+for number in range(1, 20, 2):
+    print(number)
 
-# for number in range(1, 101):
-#     total += number
+print()
 
-# print("Total:", total)
 
-# print()
+# ------------------------------------------
+# 7. Step of 5
+# ------------------------------------------
+
+print("STEP OF 5")
+
+for number in range(5, 51, 5):
+    print(number)
+
+print()
+
+
+# ------------------------------------------
+# 8. Reverse Counting
+# ------------------------------------------
+
+print("REVERSE COUNTING")
+
+for number in range(10, 0, -1):
+    print(number)
+
+print()
+
+
+# ------------------------------------------
+# 9. Multiplication Table
+# ------------------------------------------
+
+print("MULTIPLICATION TABLE")
+
+number = 5
+
+for multiplier in range(1, 11):
+    print(number, "x", multiplier, "=", number * multiplier)
+
+print()
+
+
+# ------------------------------------------
+# 10. Sum of Numbers
+# ------------------------------------------
+
+print("SUM OF NUMBERS FROM 1 TO 100")
+
+total = 0
+
+for number in range(1, 101):
+    total += number
+
+print("Total:", total)
+
+print()
 
 
 # ------------------------------------------
