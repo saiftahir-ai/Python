@@ -42,9 +42,9 @@ number = 100
 
 print(type(number))
 
-# ==============================
+# =============================
 # 2. float — Decimal Number
-# ==============================
+# =============================
 
 # A float is a number that contains a decimal point.
 
