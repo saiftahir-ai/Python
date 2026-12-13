@@ -83,9 +83,9 @@ result = 10 / 2
 print(result)
 print(type(result))
 
-# ==============================
+# =============================
 # 3. complex — Complex Number
-# ==============================
+# =============================
 
 # A complex number contains:
 
