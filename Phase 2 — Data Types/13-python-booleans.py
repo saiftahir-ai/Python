@@ -18,9 +18,9 @@ is_logged_in = True
 
 print(type(is_logged_in))
 
-#============================
+#===========================
 # 2. False
-#============================
+#===========================
 
 # False represents a condition or value that is incorrect / no / disabled.
 
