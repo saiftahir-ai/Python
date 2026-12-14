@@ -70,9 +70,9 @@ print(bool(-5))
 print(bool([1, 2, 3]))
 print(bool({"name": "Saif"}))
 
-#=========================
+#==========================
 # 4. Falsy
-#=========================
+#==========================
 
 # A value is Falsy when Python treats it as False in a condition.
 
