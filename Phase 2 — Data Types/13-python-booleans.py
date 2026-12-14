@@ -52,9 +52,9 @@ is_logged_in = username == "admin" and password == "12345"
 
 print(is_logged_in)
 
-#==========================
+#=========================
 # 3. Truthy
-#==========================
+#=========================
 
 # A value is Truthy when Python treats it as True in a condition, 
 # even if the value itself isn't literally True.
