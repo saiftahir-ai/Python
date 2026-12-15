@@ -1,189 +1,90 @@
 
 # ==========================================
-# Python While Loop
-# File: 31-python-while-loop.py
-# Company: Xenoriq Labs
+# Python Learning
+# Topic: Enumerate Function
+# File: 38-python-enumerate.py
 # ==========================================
 
 
-# ------------------------------------------
-# 1. Basic While Loop
-# ------------------------------------------
+# Example 1: Basic Enumerate
 
-print("BASIC WHILE LOOP")
+students = ["Ali", "Ahmed", "Saif", "Usman"]
 
-number = 1
+for index, student in enumerate(students):
+    print(index, student)
 
-while number <= 5:
-    print(number)
-    number += 1
 
-print()
+# Example 2: Enumerate Starting From 1
 
+fruits = ["Apple", "Banana", "Mango", "Orange"]
 
-# ------------------------------------------
-# 2. Print Numbers from 1 to 10
-# ------------------------------------------
+for index, fruit in enumerate(fruits, start=1):
+    print(index, fruit)
 
-print("NUMBERS FROM 1 TO 10")
 
-number = 1
+# Example 3: Enumerate with Strings
 
-while number <= 10:
-    print(number)
-    number += 1
+name = "Python"
 
-print()
+for index, character in enumerate(name):
+    print(index, character)
 
 
-# ------------------------------------------
-# 3. Countdown
-# ------------------------------------------
+# Example 4: Enumerate with Tuple
 
-print("COUNTDOWN")
+colors = ("Red", "Green", "Blue")
 
-count = 10
+for index, color in enumerate(colors):
+    print(index, color)
 
-while count >= 1:
-    print(count)
-    count -= 1
 
-print("Countdown completed!")
+# Example 5: Enumerate with Custom Starting Index
 
-print()
+subjects = ["Python", "C++", "JavaScript"]
 
+for index, subject in enumerate(subjects, start=10):
+    print(index, subject)
 
-# ------------------------------------------
-# 4. While Loop with Comparison Operators
-# ------------------------------------------
 
-print("COMPARISON OPERATORS")
+# Example 6: Enumerate with If Statement
 
-number = 1
+marks = [85, 45, 90, 35, 75]
 
-while number != 6:
-    print("Number:", number)
-    number += 1
+for index, mark in enumerate(marks, start=1):
 
-print()
+    if mark >= 50:
+        print("Student", index, "- Passed")
 
+    else:
+        print("Student", index, "- Failed")
 
-# ------------------------------------------
-# 5. While Loop with User Input
-# ------------------------------------------
 
-print("USER INPUT")
+# Example 7: Enumerate with List
 
-number = int(input("Enter a number: "))
+students = ["Ali", "Ahmed", "Saif", "Usman"]
 
-while number <= 5:
-    print("Current number:", number)
-    number += 1
+print("\nStudent List:")
 
-print("Loop completed!")
+for index, student in enumerate(students, start=1):
+    print(f"{index}. {student}")
 
-print()
 
+# Example 8: Searching Using Enumerate
 
-# ------------------------------------------
-# 6. Calculate Sum from 1 to 100
-# ------------------------------------------
+numbers = [10, 20, 30, 40, 50]
 
-print("SUM OF NUMBERS")
+search_number = 30
 
-number = 1
-total = 0
+for index, number in enumerate(numbers):
 
-while number <= 100:
-    total += number
-    number += 1
+    if number == search_number:
+        print("Number found!")
+        print("Index:", index)
+        print("Value:", number)
+        break
 
-print("Total Sum:", total)
+else:
+    print("Number not found!")
 
-print()
 
-
-# ------------------------------------------
-# 7. Multiplication Table
-# ------------------------------------------
-
-print("MULTIPLICATION TABLE")
-
-number = 5
-counter = 1
-
-while counter <= 10:
-    print(number, "x", counter, "=", number * counter)
-    counter += 1
-
-print()
-
-
-# ------------------------------------------
-# 8. Display Xenoriq Labs Services
-# ------------------------------------------
-
-print("XENORIQ LABS SERVICES")
-
-services = [
-    "Web Development",
-    "Full Stack Development",
-    "AI and Machine Learning",
-    "Flutter App Development"
-]
-
-index = 0
-
-while index < len(services):
-    print(services[index])
-    index += 1
-
-print()
-
-
-# ------------------------------------------
-# 9. Calculate Average Marks
-# ------------------------------------------
-
-print("STUDENT MARKS")
-
-marks = [85, 90, 78, 92, 88]
-
-index = 0
-total_marks = 0
-
-while index < len(marks):
-    total_marks += marks[index]
-    index += 1
-
-average = total_marks / len(marks)
-
-print("Total Marks:", total_marks)
-print("Average Marks:", average)
-
-print()
-
-
-# ------------------------------------------
-# 10. Simple Password Attempt Example
-# ------------------------------------------
-
-print("PASSWORD CHECK")
-
-correct_password = "python123"
-password = ""
-
-
-while password != correct_password:
-    password = input("Enter password: ")
-
-print("Access Granted!")
-
-print()
-
-
-# ------------------------------------------
-# 11. Final Example
-# ------------------------------------------
-
-print("PYTHON WHILE LOOP LESSON COMPLETED!")
+print("\nProgram Completed Successfully!")
